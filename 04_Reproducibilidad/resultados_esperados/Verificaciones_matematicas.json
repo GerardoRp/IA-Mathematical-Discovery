@@ -1,0 +1,18 @@
+{
+  "C2": {
+    "vectores": 512,
+    "pares": 130816,
+    "violaciones": 0,
+    "puntos_agregables": 0
+  },
+  "C4": {
+    "epsilon": "6.2391096431518166381549551383782733e-38",
+    "alcance": "Aritmética de la ecuación 2.2; no prueba completa"
+  },
+  "C6": {
+    "ternas": 22940,
+    "equivalencias": 22940,
+    "divisibilidades_verdaderas": 4568,
+    "alcance": "Identidad algebraica cotejada en dominio finito; no evidencia de infinitud. Compilaciones separadas en 05_Lean."
+  }
+}

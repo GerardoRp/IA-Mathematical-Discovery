@@ -1,0 +1,15 @@
+﻿Escenario,Casos que cumplen
+Base X3,C4
+Regla vigente X4,"C4, C6"
+Sin C1,"C4, C6"
+Sin C2,"C4, C6"
+Sin C3,"C4, C6"
+Sin C4,C6
+Sin C6,C4
+Excluir V-EXT parcial,C4
+C4 recodificado N2,C6
+C6 recodificado N2,C4
+Aceptar C2 N1 por comentarios externos,"C2, C4, C6"
+Aceptar V-FOR sin correspondencia,"C4, C6"
+Admitir N2,"C1, C2, C3, C4, C6"
+Admitir N2 sin revisión convocada ni parcial,"C1, C2"

@@ -1,0 +1,42 @@
+{
+  "FirstProof_R2": {
+    "combinaciones": 40,
+    "dictamenes": 39,
+    "favorables": 17,
+    "problemas_con_favorable": 7,
+    "distribucion": {
+      "Revisiones menores": 12,
+      "Rechazado": 19,
+      "Esencialmente sin fallas": 5,
+      "Sin entrega": 1,
+      "Revisiones mayores": 3
+    }
+  },
+  "FirstProof_R3": {
+    "combinaciones": 50,
+    "max_resueltos": 9,
+    "max_con_exposicion_atribucion": 7,
+    "por_sistema": {
+      "A": 7,
+      "B": 3,
+      "C": 9,
+      "D": 4
+    },
+    "estricto_por_sistema": {
+      "A": 6,
+      "C": 7,
+      "D": 2,
+      "B": 1
+    }
+  },
+  "FirstProofGradingBench": {
+    "pruebas": 16,
+    "pruebas_con_anotaciones": 13,
+    "anotaciones": 24,
+    "falsedad_declarada": {
+      "Sí": 3,
+      "No": 20,
+      "Ambigua": 1
+    }
+  }
+}

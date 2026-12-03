@@ -1,0 +1,75 @@
+{
+  "base": {
+    "C1": "Información insuficiente",
+    "C2": "Información insuficiente",
+    "C3": "Información insuficiente",
+    "C4": "Cumple",
+    "C6": "Información insuficiente"
+  },
+  "principal": {
+    "C1": "Información insuficiente",
+    "C2": "Información insuficiente",
+    "C3": "Información insuficiente",
+    "C4": "Cumple",
+    "C6": "Cumple"
+  },
+  "ampliado_N2": {
+    "C1": "Información insuficiente",
+    "C2": "Información insuficiente",
+    "C3": "Información insuficiente",
+    "C4": "Cumple",
+    "C6": "Cumple",
+    "C7": "Información insuficiente"
+  },
+  "ampliado_N0": {
+    "C1": "Información insuficiente",
+    "C2": "Información insuficiente",
+    "C3": "Información insuficiente",
+    "C4": "Cumple",
+    "C6": "Cumple",
+    "C7": "Incumplimiento comprobado"
+  },
+  "faltantes_principal": 27,
+  "faltantes_ampliado": 31,
+  "faltantes_por_eje_principal": {
+    "A": [
+      8,
+      25
+    ],
+    "B": [
+      0,
+      10
+    ],
+    "C": [
+      0,
+      5
+    ],
+    "D": [
+      10,
+      45
+    ],
+    "E": [
+      9,
+      35
+    ]
+  },
+  "combinaciones_verificacion": 4,
+  "escenarios": {
+    "Base X3": "C4",
+    "Regla vigente X4": "C4, C6",
+    "Sin C1": "C4, C6",
+    "Sin C2": "C4, C6",
+    "Sin C3": "C4, C6",
+    "Sin C4": "C6",
+    "Sin C6": "C4",
+    "Excluir V-EXT parcial": "C4",
+    "C4 recodificado N2": "C6",
+    "C6 recodificado N2": "C4",
+    "Aceptar C2 N1 por comentarios externos": "C2, C4, C6",
+    "Aceptar V-FOR sin correspondencia": "C4, C6",
+    "Admitir N2": "C1, C2, C3, C4, C6",
+    "Admitir N2 sin revisión convocada ni parcial": "C1, C2"
+  },
+  "validacion_humana": 1,
+  "revision": "Cotejo documental, computacional y validación humana. Compilaciones y alcance en 05_Lean."
+}

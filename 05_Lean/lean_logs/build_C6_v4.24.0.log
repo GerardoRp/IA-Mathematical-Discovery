@@ -1,0 +1,53 @@
+⚠ [7351/7352] Built ErdosProblems.Erdos728b (1387s)
+warning: ErdosProblems/Erdos728b.lean:12:12: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: ErdosProblems/Erdos728b.lean:14:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+info: ErdosProblems/Erdos728b.lean:1416:0: 'Erdos728b.erdos_728' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ErdosProblems/Erdos728b.lean:1419:0: 'Erdos728b.erdos_728_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7352/7352] Built ErdosProblems.Erdos728p (1387s)
+warning: ErdosProblems/Erdos728p.lean:80:68: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:80:179: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:88:82: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:101:129: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:110:203: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:118:92: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:118:148: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:124:52: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:538:92: `Nat.Icc_succ_left` has been deprecated: Use `Finset.Icc_succ_left_eq_Ioc` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} [inst : LinearOrder α] [inst_1 : LocallyFiniteOrder α] [inst_2 : SuccOrder α] [NoMaxOrder α]
+    (a b : α), Finset.Icc (Order.succ a) b = Finset.Ioc a b
+instead of
+  ∀ (a b : ℕ), Finset.Icc a.succ b = Finset.Ioc a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.Icc_succ_left` to `Finset.Icc_succ_left_eq_Ioc x`).
+warning: ErdosProblems/Erdos728p.lean:538:92: `Nat.Icc_succ_left` has been deprecated: Use `Finset.Icc_succ_left_eq_Ioc` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} [inst : LinearOrder α] [inst_1 : LocallyFiniteOrder α] [inst_2 : SuccOrder α] [NoMaxOrder α]
+    (a b : α), Finset.Icc (Order.succ a) b = Finset.Ioc a b
+instead of
+  ∀ (a b : ℕ), Finset.Icc a.succ b = Finset.Ioc a b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.Icc_succ_left` to `Finset.Icc_succ_left_eq_Ioc x`).
+warning: ErdosProblems/Erdos728p.lean:1796:114: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:3274:42: `Nat.dvd_sub'` has been deprecated: Use `Nat.dvd_sub` instead
+warning: ErdosProblems/Erdos728p.lean:4853:111: `List.get!` has been deprecated: Use `a[i]!` instead.
+warning: ErdosProblems/Erdos728p.lean:4868:111: `List.get!` has been deprecated: Use `a[i]!` instead.
+Build completed successfully (7352 jobs).
+
+real	23m19.990s
+user	0m0.000s
+sys	0m0.015s

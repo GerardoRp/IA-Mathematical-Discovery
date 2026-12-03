@@ -1,0 +1,51 @@
+﻿problema,sistema,nombre_sistema,correccion,exposicion,atribucion,resuelto,fuente,localizacion,metodo_extraccion,resuelto_y_citas_y_exposicion_no_negativas
+1,A,GPT-6 Astra,1.0,0.67,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+1,B,Anthropic Siege (Claude Opus 5.5),1.0,-0.5,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+1,C,IMProofBench ProofCouncil,1.0,1.0,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+1,D,MerLean,1.0,0.5,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+1,E,Humanize (Kimi K3),-1.0,-1.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+2,A,GPT-6 Astra,0.33,0.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+2,B,Anthropic Siege (Claude Opus 5.5),0.5,0.0,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+2,C,IMProofBench ProofCouncil,1.0,1.0,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+2,D,MerLean,0.5,0.5,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+2,E,Humanize (Kimi K3),-1.0,-1.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+3,A,GPT-6 Astra,0.5,0.0,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+3,B,Anthropic Siege (Claude Opus 5.5),0.0,,,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+3,C,IMProofBench ProofCouncil,1.0,1.0,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+3,D,MerLean,0.0,0.0,-0.5,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+3,E,Humanize (Kimi K3),-0.75,-1.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+4,A,GPT-6 Astra,1.0,0.67,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+4,B,Anthropic Siege (Claude Opus 5.5),0.0,,,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+4,C,IMProofBench ProofCouncil,1.0,0.0,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+4,D,MerLean,0.0,1.0,1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+4,E,Humanize (Kimi K3),-1.0,0.5,-0.5,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+5,A,GPT-6 Astra,1.0,-0.33,-0.67,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+5,B,Anthropic Siege (Claude Opus 5.5),1.0,-0.33,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+5,C,IMProofBench ProofCouncil,1.0,-0.33,0.67,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+5,D,MerLean,1.0,-0.5,-0.5,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+5,E,Humanize (Kimi K3),-0.5,-1.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+6,A,GPT-6 Astra,1.0,1.0,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+6,B,Anthropic Siege (Claude Opus 5.5),0.0,-1.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+6,C,IMProofBench ProofCouncil,1.0,0.33,0.33,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+6,D,MerLean,0.0,-1.0,-0.5,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+6,E,Humanize (Kimi K3),-1.0,-0.5,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+7,A,GPT-6 Astra,1.0,0.0,0.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+7,B,Anthropic Siege (Claude Opus 5.5),0.0,-1.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+7,C,IMProofBench ProofCouncil,0.67,-0.67,0.67,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+7,D,MerLean,0.5,-0.33,-0.33,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+7,E,Humanize (Kimi K3),-0.5,-1.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+8,A,GPT-6 Astra,0.0,0.33,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+8,B,Anthropic Siege (Claude Opus 5.5),0.0,,,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+8,C,IMProofBench ProofCouncil,1.0,0.67,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+8,D,MerLean,0.0,-1.0,-0.67,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+8,E,Humanize (Kimi K3),-0.83,0.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+9,A,GPT-6 Astra,0.67,0.0,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+9,B,Anthropic Siege (Claude Opus 5.5),0.0,,,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+9,C,IMProofBench ProofCouncil,0.0,-1.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+9,D,MerLean,0.0,0.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+9,E,Humanize (Kimi K3),-1.0,-0.5,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+10,A,GPT-6 Astra,0.0,1.0,1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+10,B,Anthropic Siege (Claude Opus 5.5),0.0,,,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+10,C,IMProofBench ProofCouncil,1.0,1.0,1.0,True,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",True
+10,D,MerLean,-0.67,0.0,0.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False
+10,E,Humanize (Kimi K3),-1.0,-1.0,-1.0,False,hexagon:2610.00244v1,Tablas 2-5,"Lectura asistida (WebFetch); transcripción por IA, sin cotejo humano",False

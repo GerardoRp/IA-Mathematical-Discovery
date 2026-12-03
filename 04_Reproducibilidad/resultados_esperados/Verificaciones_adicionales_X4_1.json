@@ -1,0 +1,18 @@
+{
+  "C4": {
+    "K": 762316628416213962,
+    "margen_relativo_inferior_positivo": "8.7801320725129573490543618521738840E-19",
+    "certificado_racional": true,
+    "alcance": "Signo del numerador de (2.2), no prueba completa"
+  },
+  "C6": {
+    "comprobaciones_valuaciones_y_acarreos": 220260,
+    "casos_primos_grandes": 176163,
+    "alcance": "Controles finitos de lemas de una reconstrucción escrita; no compilación Lean"
+  },
+  "FirstProof_R3": {
+    "celdas_cotejadas": 150,
+    "discrepancias": [],
+    "fuente": "hexagon:2610.00244v1, tablas 2–4"
+  }
+}

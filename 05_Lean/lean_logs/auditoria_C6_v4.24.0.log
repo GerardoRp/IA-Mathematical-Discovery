@@ -1,0 +1,23 @@
+'Erdos728b.erdos_728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos728b.erdos_728_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos728p.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos728p.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_erdos_728_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos728b.erdos_728 : ∀ (C ε : ℝ), 0 < C → 0 < ε → ε < 1 / 2 → (Erdos728b.good_triples C ε).Infinite
+def Erdos728b.good_triples : ℝ → ℝ → Set (ℕ × ℕ × ℕ) :=
+fun C ε =>
+  {(a, b, n) |
+    ε * ↑n ≤ ↑a ∧
+      ↑a ≤ (1 - ε) * ↑n ∧ ε * ↑n ≤ ↑b ∧ ↑b ≤ (1 - ε) * ↑n ∧ a ! * b ! ∣ n ! * (a + b - n)! ∧ ↑a + ↑b > ↑n + C * log ↑n}
+Erdos728p.theorem_1_2 : (fun x => ↑(Erdos728p.bad_set_intrinsic_1_2 x).card) =o[Filter.atTop] fun x => x
+def Erdos728p.bad_set_intrinsic_1_2 : ℝ → Finset ℕ :=
+fun x => {m ∈ Finset.Icc 1 ⌊x⌋₊ | ∃ k ∈ Finset.Icc 1 (Erdos728p.K_small ↑m), ¬(m + k).choose k ∣ (2 * m).choose m}
+def Erdos728p.K_small : ℝ → ℕ :=
+fun x => ⌊rexp (0.5 * √(log x))⌋₊
+Erdos728p.theorem_1_1 : (fun x => ↑(Erdos728p.bad_set_thm_1_1 x).card) =o[Filter.atTop] fun x => x
+def Erdos728p.property_thm_1_1 : ℕ → Prop :=
+fun m => ∀ k ∈ Finset.Icc 1 ⌊0.7 * log ↑m⌋₊, (m + k).descFactorial k ∣ (2 * m).choose m
+
+real	0m52.680s
+user	0m0.000s
+sys	0m0.031s

@@ -1,0 +1,92 @@
+{
+  "C2": {
+    "ternas_examinadas": 22238720,
+    "ternas_colineales": 0,
+    "segundos": 5.9,
+    "puntos_fuera": 6049,
+    "puntos_agregables": 0,
+    "violaciones_al_agregar_min_max": [
+      4,
+      256
+    ],
+    "valor_57_posible_en_control_negativo": false,
+    "control_negativo_notebook": {
+      "detecciones_por_pares": 57,
+      "ternas_distintas": 19
+    },
+    "distribucion_violaciones_al_agregar": {
+      "4": 16,
+      "8": 16,
+      "10": 64,
+      "11": 192,
+      "12": 32,
+      "13": 384,
+      "14": 192,
+      "15": 128,
+      "17": 192,
+      "18": 672,
+      "19": 128,
+      "20": 256,
+      "21": 512,
+      "22": 384,
+      "23": 1152,
+      "24": 512,
+      "25": 256,
+      "26": 256,
+      "28": 192,
+      "30": 128,
+      "32": 256,
+      "40": 16,
+      "44": 32,
+      "48": 56,
+      "56": 16,
+      "80": 8,
+      "256": 1
+    }
+  },
+  "C4": {
+    "K_intervalos": 762316628416213962,
+    "margen_intervalo": [
+      "8.7801320725129573491e-19",
+      "8.7801320725129573491e-19"
+    ],
+    "margen_positivo_intervalos": true,
+    "K_BBP": [
+      762316628416213962,
+      762316628416213962
+    ],
+    "K_coinciden": true,
+    "margen_inferior_BBP_positivo": true,
+    "margen_inferior_BBP": 8.780132072512957e-19,
+    "epsilon_con_delta_101^-2K": "6.2391096431518166382e-38",
+    "epsilon_con_delta_101^-2(K-1)": "6.2391096431518166463e-38"
+  },
+  "C6": {
+    "identidad_algebraica_verificada_en": 22940,
+    "lema1_casos": 13415752,
+    "lema2_casos_p>2k": 12426178,
+    "ilustracion_C1_Cp2": {
+      "m_en_ventana": 3999,
+      "ternas_validas": 2515,
+      "fraccion": 0.6289,
+      "ultimas": [
+        [
+          4011,
+          3998,
+          7996
+        ],
+        [
+          4012,
+          3999,
+          7998
+        ],
+        [
+          4013,
+          4000,
+          8000
+        ]
+      ]
+    }
+  },
+  "segundos_total": 136.4
+}

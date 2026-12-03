@@ -1,0 +1,8 @@
+name = "c3orig"
+version = "0.1.0"
+defaultTargets = []
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.27.0"

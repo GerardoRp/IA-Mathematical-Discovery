@@ -1,0 +1,5 @@
+'erdos_1051_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	4m2.394s
+user	0m0.000s
+sys	0m0.031s

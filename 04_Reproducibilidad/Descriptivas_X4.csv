@@ -1,0 +1,127 @@
+﻿version_protocolo,caso,eje,variable,valor,fuente,localizacion
+2.0-interno,C1,A,problema matemático,Relación entre signatura y pendiente natural de nudos hiperbólicos,davies2021,Sec. topología
+2.0-interno,C2,A,problema matemático,Cap sets grandes en dimensión 8,romeraparedes2024,Sec. cap set
+2.0-interno,C3,A,problema matemático,Problema #1051 de Erdős,erdos2026,§2.2
+2.0-interno,C4,A,problema matemático,Conjetura de la distancia unitaria en el plano,alon2026,Teorema 1.1
+2.0-interno,C6,A,problema matemático,Problema #728 de Erdős (divisibilidad de factoriales),sothanaphan2026,Teorema 1
+2.0-interno,C5,A,problema matemático,Clases de Weil algebraicas en variedades abelianas (afirmación retirada),openai2026history,Entrada 7-oct-2026
+2.0-interno,C1,B,quién verificó (relación con el resultado),Autores; arbitraje editorial del artículo,davies2021,Artículo; ref. 27
+2.0-interno,C2,B,quién verificó (relación con el resultado),Evaluador automático; autores; arbitraje editorial,romeraparedes2024,Methods
+2.0-interno,C3,B,quién verificó (relación con el resultado),Equipo del desarrollador; formalización Lean de un coautor,erdos2026,§1.1; Obs. 2.2
+2.0-interno,C4,B,quién verificó (relación con el resultado),Matemáticos contactados por el desarrollador,alon2026; howlett2026,Resumen; prensa
+2.0-interno,C6,B,quién verificó (relación con el resultado),Sistema formal (Lean); redactor y participantes del foro,sothanaphan2026,§6; apéndice
+2.0-interno,C5,B,quién verificó (relación con el resultado),No reporta / no localizado en lo leído,openai2026history,Entrada 7-oct-2026
+2.0-interno,C1,B,matemáticos ajenos al sistema participaron en la revisión,No identificado (informes de arbitraje no consultados),davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,B,matemáticos ajenos al sistema participaron en la revisión,No identificado (informes de arbitraje no consultados),romeraparedes2024,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C3,B,matemáticos ajenos al sistema participaron en la revisión,No identificado para la correspondencia del enunciado,erdos2026,§2.2
+2.0-interno,C4,B,matemáticos ajenos al sistema participaron en la revisión,Sí,alon2026,§3-6
+2.0-interno,C6,B,matemáticos ajenos al sistema participaron en la revisión,Sí (participantes del foro; Pomerance escribió una extensión),sothanaphan2026,Apéndices
+2.0-interno,C5,B,matemáticos ajenos al sistema participaron en la revisión,No reporta / no localizado en lo leído,-,-
+2.0-interno,C1,B,independencia del proceso de verificación,Arbitraje editorial (informes no consultados),davies2021,Referencia editorial
+2.0-interno,C2,B,independencia del proceso de verificación,Arbitraje editorial (informes no consultados),romeraparedes2024,Referencia editorial
+2.0-interno,C3,B,independencia del proceso de verificación,No independiente documentado (equipo y coautor),erdos2026,Obs. 2.2
+2.0-interno,C4,B,independencia del proceso de verificación,"Externa, no independiente (invitada por el desarrollador)",alon2026; howlett2026,§6; prensa
+2.0-interno,C6,B,independencia del proceso de verificación,Comunitaria informal; sin protocolo de independencia,sothanaphan2026,Apéndice
+2.0-interno,C5,B,independencia del proceso de verificación,No reporta / no localizado en lo leído,-,-
+2.0-interno,C1,B,revisión por pares del texto fuente,Artículo arbitrado,davies2021,Nature 600
+2.0-interno,C2,B,revisión por pares del texto fuente,Artículo arbitrado,romeraparedes2024,Nature 625
+2.0-interno,C3,B,revisión por pares del texto fuente,Estudio original sin arbitraje (preprint); generalización posterior publicada como artículo arbitrado en Bull. Lond. Math. Soc. (v4.2),erdos2026; barreto2026gen,arXiv; journal_ref de arXiv:2601.21442v3
+2.0-interno,C4,B,revisión por pares del texto fuente,Preprint,alon2026,arXiv v1
+2.0-interno,C6,B,revisión por pares del texto fuente,Preprint,sothanaphan2026,arXiv v5
+2.0-interno,C5,B,revisión por pares del texto fuente,Repositorio del desarrollador,openai2026history,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C1,B,correspondencia del enunciado formal con el informal,No aplica (sin formalización codificada),-,-
+2.0-interno,C2,B,correspondencia del enunciado formal con el informal,No aplica (sin formalización codificada),-,-
+2.0-interno,C3,B,correspondencia del enunciado formal con el informal,"Compilada la prueba de Barreto; liminf real finito, excluye infinito. Sin comprobación externa de correspondencia con la prueba de Aletheia.",erdos2026,Obs. 2.2
+2.0-interno,C4,B,correspondencia del enunciado formal con el informal,No aplica (sin formalización en lo leído),alon2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,B,correspondencia del enunciado formal con el informal,"erdos_728 y erdos_728_fc compilados, cada uno con alcance distinto del teorema 1; puente desde Pomerance compilado para el enunciado formalizado; sin comprobación externa.",sothanaphan2026; formalconjecturesrepo; leanproofsrepo,§6; archivos #728 y Erdos728p.lean en commits registrados
+2.0-interno,C5,B,correspondencia del enunciado formal con el informal,No evaluada,-,-
+2.0-interno,C1,C,búsqueda bibliográfica: quién,Autores,davies2021,Sec. topología
+2.0-interno,C2,C,búsqueda bibliográfica: quién,Autores,romeraparedes2024,Sec. cap set
+2.0-interno,C3,C,búsqueda bibliográfica: quién,Autores (equipo del desarrollador),erdos2026,§1.4
+2.0-interno,C4,C,búsqueda bibliográfica: quién,Comentaristas contactados por el desarrollador,alon2026,§3-6
+2.0-interno,C6,C,búsqueda bibliográfica: quién,Participante del foro,sothanaphan2026,Apéndice
+2.0-interno,C5,C,búsqueda bibliográfica: quién,No evaluada,-,-
+2.0-interno,C1,C,trabajo previo cercano señalado,No reporta / no localizado en lo leído,davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,C,trabajo previo cercano señalado,Mejor tamaño previo en n=8: 496,romeraparedes2024,Sec. cap set (lectura asistida del PDF)
+2.0-interno,C3,C,trabajo previo cercano señalado,El equipo presenta la novedad como no garantizada,erdos2026,§1.4
+2.0-interno,C4,C,trabajo previo cercano señalado,Sí: ideas muy cercanas no referidas en la salida de la IA (M. M. Wood),openai2026unitremarks; howlett2026,"Comentarios, p. 17; prensa"
+2.0-interno,C6,C,trabajo previo cercano señalado,"Sí: métodos muy cercanos a Pomerance (2014), según addendum de Tao; resultado explícito considerado nuevo, N1 provisional.",sothanaphan2026,Resumen; apéndice
+2.0-interno,C5,C,trabajo previo cercano señalado,No evaluada,-,-
+2.0-interno,C1,D,herramientas y recursos,Modelo supervisado y atribución; cómputo de horas en una GPU,davies2021,Methods
+2.0-interno,C2,D,herramientas y recursos,"LLM, evaluador automático y cómputo distribuido",romeraparedes2024,Methods
+2.0-interno,C3,D,herramientas y recursos,Agente interno sobre Gemini Deep Think; Lean usado por un coautor,feng2026autonomous; erdos2026,§2-3; Obs. 2.2
+2.0-interno,C4,D,herramientas y recursos,Modelo interno sin nombre; prompt redactado por IA y calificador de IA; cómputo no localizado,alon2026; openai2026unitproof,§1; Statement on AI Use
+2.0-interno,C6,D,herramientas y recursos,GPT-5.2 Pro y Aristotle (Lean),sothanaphan2026,Resumen
+2.0-interno,C5,D,herramientas y recursos,Modelo interno; promedio de campaña de cómputo,openai2026repo,README
+2.0-interno,C1,E,intentos totales (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C2,E,intentos totales (caso),140 corridas para n=8,romeraparedes2024,Sec. robustez
+2.0-interno,C3,E,intentos totales (caso),No reporta / no localizado en lo leído (solo campaña),erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,intentos totales (caso),No reporta / no localizado en lo leído,openai2026unit,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,intentos totales (caso),No reporta / no localizado en lo leído (se documentan dos iteraciones),sothanaphan2026,Apéndice
+2.0-interno,C5,E,intentos totales (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C1,E,intentos exitosos (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C2,E,intentos exitosos (caso),4,romeraparedes2024,Sec. robustez
+2.0-interno,C3,E,intentos exitosos (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C4,E,intentos exitosos (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C6,E,intentos exitosos (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C5,E,intentos exitosos (caso),No reporta / no localizado en lo leído,-,-
+2.0-interno,C1,E,intentos fallidos o parciales documentados,Una primera conjetura falsa (formulada por personas con apoyo del modelo),davies2021,Sec. topología
+2.0-interno,C2,E,intentos fallidos o parciales documentados,"136 corridas de n=8 sin hallar tamaño 512 (140 − 4, cálculo propio)",romeraparedes2024,Sec. robustez
+2.0-interno,C3,E,intentos fallidos o parciales documentados,No reporta / no localizado en lo leído (solo campaña),erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,intentos fallidos o parciales documentados,No reporta / no localizado en lo leído,-,-
+2.0-interno,C6,E,intentos fallidos o parciales documentados,Primer resultado parcial,sothanaphan2026,Apéndice
+2.0-interno,C5,E,intentos fallidos o parciales documentados,La propia afirmación fue retirada,openai2026history,Entrada 7-oct-2026
+2.0-interno,C1,E,denominador disponible,No,davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,E,denominador disponible,"Sí, del caso",romeraparedes2024,Sec. robustez
+2.0-interno,C3,E,denominador disponible,Solo de campaña,erdos2026,Tabla 2
+2.0-interno,C4,E,denominador disponible,No localizado,openai2026unit,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,denominador disponible,No,sothanaphan2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C5,E,denominador disponible,"Solo de campaña, sin tasa de éxito calculable",openai2026repo,README
+2.0-interno,C1,E,tipo de evidencia de la fuente principal,Experimento computacional y demostración,davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,E,tipo de evidencia de la fuente principal,Experimento computacional,romeraparedes2024,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C3,E,tipo de evidencia de la fuente principal,Estudio de campaña y demostración,erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,tipo de evidencia de la fuente principal,Demostración y opinión experta,alon2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,tipo de evidencia de la fuente principal,Demostración escrita y relato del proceso,sothanaphan2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C5,E,tipo de evidencia de la fuente principal,Aviso institucional,openai2026history,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C1,E,nivel de lectura de la fuente principal,Texto principal y Methods,davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,E,nivel de lectura de la fuente principal,Parcial (50 000 de 69 506 caracteres),romeraparedes2024,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C3,E,nivel de lectura de la fuente principal,Parcial,erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,nivel de lectura de la fuente principal,Parcial (50 000 de 73 732 caracteres),alon2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,nivel de lectura de la fuente principal,Completa (texto HTML v5),sothanaphan2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C5,E,nivel de lectura de la fuente principal,Historial completo consultado; manuscritos retirados no abiertos,openai2026history,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C1,E,afiliaciones y posibles conflictos de interés,Autoría con afiliación al desarrollador; declaración de intereses no consultada,davies2021,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,E,afiliaciones y posibles conflictos de interés,Autoría con afiliación al desarrollador; declaración de intereses no consultada,romeraparedes2024,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C3,E,afiliaciones y posibles conflictos de interés,"Estudio escrito por el equipo del desarrollador, que clasifica su propio sistema",erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,afiliaciones y posibles conflictos de interés,Verificadores contactados por el desarrollador; compensación no localizada,alon2026; howlett2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,afiliaciones y posibles conflictos de interés,Sistemas comerciales de dos empresas; declaración de intereses no localizada,sothanaphan2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C5,E,afiliaciones y posibles conflictos de interés,El desarrollador informa sobre su propio resultado,openai2026history,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C1,E,limitaciones de la fuente,Prueba completa publicada en Geometry & Topology (2024) y no leída por completo (v4.2),davies2021; davies2021arxiv,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C2,E,limitaciones de la fuente,Suplemento con programas no inspeccionado,romeraparedes2024,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C3,E,limitaciones de la fuente,"Autoevaluación; artefacto Lean de Barreto compilado, no certifica la prueba de Aletheia ni cubre liminf infinito.",erdos2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C4,E,limitaciones de la fuente,Salida original no publicada; parte final no leída,alon2026; howlett2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C6,E,limitaciones de la fuente,Redactor participante; sin arbitraje; escrito asistido por IA,sothanaphan2026,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C5,E,limitaciones de la fuente,No explica quién detectó el error,openai2026history,Valoración del análisis sobre lo leído; sin pasaje único
+2.0-interno,C1,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+2.0-interno,C2,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+2.0-interno,C3,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+2.0-interno,C4,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+2.0-interno,C6,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+2.0-interno,C5,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,-,-
+"2.0-interno (v4.3, corpus ampliado)",C7,A,problema matemático,Problema 8a de D. D. Anderson (cuasi-completitud débil frente a cuasi-completitud en anillos locales noetherianos),ju2026,§4.1
+"2.0-interno (v4.3, corpus ampliado)",C7,B,quién verificó (relación con el resultado),Lean 4 con Comparator; enunciado formal revisado por los autores; agente verificador en lenguaje natural,ju2026; andersonrepo2026,§4.4; Apéndice 16
+"2.0-interno (v4.3, corpus ampliado)",C7,B,matemáticos ajenos al sistema participaron en la revisión,"No localizado (la verificación humana de J. Jiang et al., 2026, comparte autores)",ju2026; jiang2026rethlas,Agradecimientos; resumen de arXiv:2605.25259
+"2.0-interno (v4.3, corpus ampliado)",C7,B,independencia del proceso de verificación,Interna: autores y verificación formal automática; sin revisión independiente,ju2026,§4.4; Apéndice 16
+"2.0-interno (v4.3, corpus ampliado)",C7,B,revisión por pares del texto fuente,"Preprint sin versión arbitrada localizada; aceptado como póster en un taller (MATH-AI, NeurIPS 2026), sin constancia de arbitraje de la prueba",ju2026; neurips2026mathai,Página del taller
+"2.0-interno (v4.3, corpus ampliado)",C7,B,correspondencia del enunciado formal con el informal,main_theorem prueba copia literal de Challenge.lean; compilación y axiomas comprobados. Comparator no ejecutado; definiciones de Anderson sin cotejo externo.,ju2026,Apéndice 16
+"2.0-interno (v4.3, corpus ampliado)",C7,C,búsqueda bibliográfica: quién,Rethlas con Matlas y búsqueda web; los autores señalan después el ejemplo de Nagata (1962),ju2026,§4.3; Apéndice 10
+"2.0-interno (v4.3, corpus ampliado)",C7,C,trabajo previo cercano señalado,"Sí: Nagata (1962, Ap. A1, E3.1) ya contiene un contraejemplo; Jensen y Farley usados en la prueba",ju2026,Apéndice 10 (Remark); §4.2
+"2.0-interno (v4.3, corpus ampliado)",C7,D,herramientas y recursos,"Rethlas (OpenAI Codex con GPT-5.4), Matlas, Archon (Claude Code), LeanSearch, Comparator; ≈45 min y ≈80 h",ju2026,§3; §4.3–4.4
+"2.0-interno (v4.3, corpus ampliado)",C7,E,intentos totales (caso),No reporta / no localizado en lo leído,ju2026,-
+"2.0-interno (v4.3, corpus ampliado)",C7,E,intentos exitosos (caso),No reporta / no localizado en lo leído,ju2026,-
+"2.0-interno (v4.3, corpus ampliado)",C7,E,intentos fallidos o parciales documentados,Estrategia inicial fallida de la formalización (Zorn) y refactorización; ablación separada con una rama guiada por un esquema humano (2 h 12 min) y una autónoma (3 h 43 min),ju2026,§4.4; Ap. 15.3–15.4
+"2.0-interno (v4.3, corpus ampliado)",C7,E,denominador disponible,No,ju2026,-
+"2.0-interno (v4.3, corpus ampliado)",C7,E,tipo de evidencia de la fuente principal,"Demostración escrita, prueba formal en Lean y relato del proceso",ju2026,"§4; Apéndices 7, 9, 16"
+"2.0-interno (v4.3, corpus ampliado)",C7,E,nivel de lectura de la fuente principal,"Texto original parcial (§1, §3–4 y apéndices pertinentes); repositorio Anderson inspeccionado y compilado; no lectura íntegra.",ju2026,-
+"2.0-interno (v4.3, corpus ampliado)",C7,E,afiliaciones y posibles conflictos de interés,"Universidad de Pekín, IQuest Research y otras; financiamiento público chino; sin declaración de conflictos localizada",ju2026,Afiliaciones; Agradecimientos
+"2.0-interno (v4.3, corpus ampliado)",C7,E,limitaciones de la fuente,Preprint; especificación revisada por autores. Proyecto compilado; Comparator no ejecutado (Linux) y correspondencia original no verificada externamente.,ju2026,§5.2.3; Apéndice 16
+"2.0-interno (v4.3, corpus ampliado)",C7,E,perspectiva de género e interseccional (evidencia en la fuente),No localizada en lo leído; no se infiere de nombres,ju2026,-

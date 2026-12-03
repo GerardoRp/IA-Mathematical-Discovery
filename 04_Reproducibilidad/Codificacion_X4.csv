@@ -1,0 +1,169 @@
+﻿caso,dimension,elemento,categoria,fuente,localizacion,nota
+C1,TIPO,tipo de logro,L3; L4,davies2021,Resumen; sec. sobre topología,Relación detectada con ML; conjetura y teorema formulados por personas.
+C1,D1,novedad,N2,davies2021,Sec. topología,Los autores declaran que la relación no se conocía; no se localizó corroboración externa. Informes de arbitraje sin consultar.
+C1,D2,estado,VIGENTE,davies2021,Sec. topología,Sin refutación localizada; no se hizo búsqueda exhaustiva.
+C1,D2,tipos de comprobación,V-EXT; V-AUT,davies2021; davies2021arxiv,"arXiv:2111.15323v3, journal_ref (texto original vía API de arXiv)",v4.1 (2026-11-27; antes: V-EXT (parcial); V-AUT). La v4 dejó V-EXT como parcial porque la prueba completa estaba en un preprint sin arbitraje consultado; ese trabajo se publicó arbitrado en Geometry & Topology 28 (2024) 2313–2343. Informes no consultados.
+C1,D3,autonomía,C,davies2021,Marco general; contribuciones de autores,Asignada por nosotros: el ML orienta y las personas conjeturan y demuestran.
+C1,D4,1 elegir problema,Sí,davies2021,Marco general,Los autores eligen las áreas y objetos.
+C1,D4,2 formular/formalizar,Sí,davies2021,Marco general; sec. topología,Definen invariantes y la pendiente natural.
+C1,D4,3 andamiaje/evaluador/prompt,Sí,davies2021,Methods,Datos y modelo diseñados por el equipo.
+C1,D4,4 pistas durante la búsqueda,Sí,davies2021,Marco general (proceso iterativo),El proceso descrito es iterativo con matemáticos.
+C1,D4,5 filtrar candidatos,Sí,davies2021,Sec. topología,Interpretan la atribución y descartan la primera conjetura.
+C1,D4,6 corregir/completar,Sí,davies2021,Sec. topología,La conjetura inicial con vol(K) es refutada con trenzas construidas por los autores; se corrige a la cota con inj(K)^-3.
+C1,D4,7 simplificar/generalizar/redactar,Sí,davies2021,Artículo,Redacción a cargo de los autores.
+C1,D4,8 validar,Sí,davies2021,Sec. topología,Demostración y contraejemplos de los autores.
+C1,D5,modelo y versión,documentado,davies2021,Methods,"Red [300,300,300], sigmoide, Adam."
+C1,D5,sistema accesible a terceros,parcial,davies2021,Code availability,Cuadernos y datos anunciados en github.com/deepmind; no inspeccionados.
+C1,D5,prompts/transcripciones,NA,davies2021,-,No es un sistema conversacional.
+C1,D5,código del método,parcial,davies2021,Code availability,Declarado; no inspeccionado.
+C1,D5,artefacto verificable,documentado,davies2021,Teorema; ref. 27,Teorema enunciado; prueba en preprint no leído por completo.
+C1,D5,cómputo,parcial,davies2021,Texto principal,Horas en una GPU.
+C1,D5,fallos y denominador,parcial,davies2021,Sec. topología; Methods,Se informa la conjetura falsa y fallos de cálculo del radio de inyectividad (2.8-7.8 %); sin denominador de intentos del método.
+C1,D6,a publicación arbitrada,documentado,davies2021,Referencia editorial,Nature 600:70-74.
+C1,D6,b uso posterior por otro equipo,EI-NA,-,-,No se buscó.
+C1,D6,c valoración firmada de especialistas,EI-NA,-,-,Informes de arbitraje no consultados.
+C1,D6,d valoración de autores,documentado,davies2021,Texto principal,Valoración de los propios autores.
+C2,TIPO,tipo de logro,L4,romeraparedes2024,Sec. cap set,Construcción de tamaño 512.
+C2,D1,novedad,N2,romeraparedes2024,Sec. cap set; Fig. 4a (no vista),"Comparan con lo conocido (en n=8, 496 -> 512; lectura asistida del PDF, v3); Ellenberg es coautor, no es externo."
+C2,D2,estado,VIGENTE,romeraparedes2024,Búsqueda no exhaustiva; sin pasaje único,Sin refutación localizada.
+C2,D2,tipos de comprobación,V-EXA; V-EXT; V-AUT,romeraparedes2024; funsearchrepo,Certificado n8_size512.txt; comprobaciones X3,Se verificaron 512 vectores y 130816 pares sin ternas prohibidas; conjunto maximal por inclusión. No se prueba optimalidad ni novedad histórica. Arbitraje editorial no inspeccionado en informes.
+C2,D3,autonomía,PENDIENTE (A o C),romeraparedes2024,Fig. 1; sec. cap set,Los autores no usan H/C/A. Decidir si diseñar esqueleto y evaluador es intervención esencial.
+C2,D4,1 elegir problema,Sí,romeraparedes2024,Introducción,Los autores eligen los problemas.
+C2,D4,2 formular/formalizar,Sí,romeraparedes2024,Methods,El problema se especifica como evaluador.
+C2,D4,3 andamiaje/evaluador/prompt,Sí,romeraparedes2024,Methods,"Esqueleto, evaluador y estrategia de prompt."
+C2,D4,4 pistas durante la búsqueda,EI-NP,romeraparedes2024,Methods,Se describe búsqueda automatizada; no se halló declaración explícita para las corridas de n=8.
+C2,D4,5 filtrar candidatos,EI-NP,romeraparedes2024,Methods,La selección por puntaje es automática; no se declara filtrado humano.
+C2,D4,6 corregir/completar,EI-NP,romeraparedes2024,-,No se reporta corrección del programa que construye el 512.
+C2,D4,7 simplificar/generalizar/redactar,Sí,romeraparedes2024,Sec. cap set,Simplificación manual del programa a una construcción explícita.
+C2,D4,8 validar,Sí,romeraparedes2024,Referencia editorial; Methods,"Evaluador automático, autores y arbitraje."
+C2,D5,modelo y versión,documentado,romeraparedes2024,Methods,Codey (PaLM 2).
+C2,D5,sistema accesible a terceros,parcial,romeraparedes2024,Methods,Codey tenía API pública según el texto; disponibilidad de FunSearch y del modelo hoy sin comprobar.
+C2,D5,prompts/transcripciones,parcial,romeraparedes2024,Methods,Estrategia de prompt descrita; transcripciones no vistas.
+C2,D5,código del método,EI-NA,romeraparedes2024,Tramo final no leído,Falta leer disponibilidad de código.
+C2,D5,artefacto verificable,documentado,romeraparedes2024,"Suplemento, Apéndice C (no visto)",Programas publicados según el texto; no inspeccionados.
+C2,D5,cómputo,documentado,romeraparedes2024,Methods,Del orden de 10^6 muestras; 15 muestreadores y 150 evaluadores (configuración típica).
+C2,D5,fallos y denominador,documentado,romeraparedes2024,Sec. robustez,"En n=8, 4 de 140 corridas hallaron un cap set de 512."
+C2,D6,a publicación arbitrada,documentado,romeraparedes2024,Referencia editorial,Nature 625:468-475.
+C2,D6,b uso posterior por otro equipo,EI-NA,-,-,No se buscó.
+C2,D6,c valoración firmada de especialistas,documentado,phillips2024; gracevoloch2026; friedmankish2026,"Phillips, sección DeepMind; Grace y Voloch, §1; Friedman y Kish Bar-On, apartado cap sets",Comentario firmado por un matemático ajeno al equipo; los artículos posteriores reconocen la cota o describen el progreso. No se localizó análisis independiente exhaustivo de la prioridad histórica. N2 permanece en escenario base.
+C2,D6,d valoración de autores,documentado,romeraparedes2024,Texto principal,Los autores destacan la mejora de la cota (resultado asociado).
+C3,TIPO,tipo de logro,L4,erdos2026,§1.2; §2.2,Los autores lo clasifican como resolución autónoma.
+C3,D1,novedad,N2,erdos2026; barreto2026gen,"arXiv:2601.21442v3, §2 (Observación 4(4))","v4.2 (2026-11-28; antes: N2). Categoría sin cambio, nota ampliada: las personas autoras del artículo arbitrado (entre ellas Kovač, que no firma el estudio original) declaran no haber encontrado en la literatura series de la forma estudiada; es una evaluación propia de quienes presentan el resultado, no una corroboración por especialistas ajenos, y los informes de arbitraje no son públicos."
+C3,D2,estado,VIGENTE,erdos2026; erdos1051,§2.2; página del problema,La página lo marca PROVED (LEAN) (leída con resumen asistido).
+C3,D2,tipos de comprobación,V-FOR; V-EXT (parcial); V-AUT,erdos2026; barreto2026gen,"arXiv:2601.21442v3 (versión aceptada en Bull. Lond. Math. Soc.), §1 «Declaration of AI usage», §2 Teorema 2, Observación 4(3) y §3 (texto original completo leído el 28-nov-2026); 05_Lean/Resultados_compilacion_Lean.md","V-FOR: prueba de Barreto (foro original Lean 4.27.0 y versión curada 4.29.1) compilada, axiomas estándar; liminf real finito, no cubre infinito. No certifica prueba de Aletheia. V-EXT parcial: generalización arbitrada de Barreto et al. implica #1051; V-AUT: evaluación del estudio."
+C3,D3,autonomía,A,feng2026autonomous,§6.1; Tabla 1,Asignada por el desarrollador.
+C3,D4,1 elegir problema,Sí,erdos2026; barreto2026gen,"arXiv:2601.21442v3, §1","v4.2 (2026-11-28; antes: Sí). Categoría sin cambio, nota ampliada: las personas eligieron el universo de problemas (700 problemas «abiertos» de la base de Bloom), pero según el artículo arbitrado Aletheia acotó por sí mismo, dentro de ese conjunto, los problemas que podía resolver. La selección del problema concreto fue compartida."
+C3,D4,2 formular/formalizar,EI-NP,erdos2026,§1.1,No se reporta reformulación; enunciado tomado de la base.
+C3,D4,3 andamiaje/evaluador/prompt,Sí,feng2026autonomous,§2,Diseño del agente y del verificador.
+C3,D4,4 pistas durante la búsqueda,No (declarado),feng2026autonomous,§6.1.1,En el estudio Erdős el papel humano declarado es corregir imprecisiones menores.
+C3,D4,5 filtrar candidatos,Sí,erdos2026,§1.1,Verificador de IA y filtro humano.
+C3,D4,6 corregir/completar,Sí,erdos2026,Observación 2.2,Error menor en el Lema 2 (desigualdades estrictas).
+C3,D4,7 simplificar/generalizar/redactar,Sí,erdos2026,§1.3,Soluciones reescritas por personas; generalización posterior con humanos e IA.
+C3,D4,8 validar,Sí,erdos2026,§1.1; Obs. 2.2,Expertos del equipo y formalización Lean.
+C3,D5,modelo y versión,documentado,feng2026autonomous,§2-3,Aletheia sobre Deep Think; modelo base de nov-2025 (Gemini 3).
+C3,D5,sistema accesible a terceros,EI-NA,feng2026autonomous,§2,Agente interno; acceso público no comprobado.
+C3,D5,prompts/transcripciones,parcial,feng2026autonomous,Resumen,Anuncian transcripciones en GitHub; no inspeccionadas.
+C3,D5,código del método,EI-NA,-,-,No consultado.
+C3,D5,artefacto verificable,documentado,erdos2026,§2.2; 05_Lean/Resultados_compilacion_Lean.md,"Prueba escrita y prueba Lean original de Barreto de 803 líneas, compilada en 4.27.0; versión curada compilada en 4.29.1. Alcance y axiomas en 05_Lean."
+C3,D5,cómputo,parcial,feng2026autonomous,§4.3; §5.1,Costos relativos y ablación; no costo absoluto.
+C3,D5,fallos y denominador,documentado (campaña),erdos2026,§1.1; Tabla 2,"700 intentos, 212 marcados, 200 calificados, 63 correctos, 13 significativos."
+C3,D6,a publicación arbitrada,documentado,erdos2026; barreto2026gen,"arXiv:2601.21442v3, journal_ref y §1 (texto original)","v4.2 (2026-11-28; antes: EI-NA). La v4 anotó «Se leyó un preprint», en contradicción con la comprobación V-EXT añadida en la v4.1. Se documenta la publicación arbitrada de una generalización posterior (Bull. Lond. Math. Soc. 58(8), e70457) que implica el resultado; el estudio original (Feng et al., 2026) sigue sin arbitraje y la demostración de Aletheia no se publicó en la revista."
+C3,D6,b uso posterior por otro equipo,EI-NA,erdos2026,§2.2,La generalización posterior incluye al equipo; no cuenta como uso independiente.
+C3,D6,c valoración firmada de especialistas,EI-NA,-,-,No localizada.
+C3,D6,d valoración de autores,documentado,erdos2026,§1.2; §1.6,Los autores: ninguno de los cuatro alcanza por sí solo nivel de artículo; destacan #1051 de forma tentativa.
+C4,TIPO,tipo de logro,L4,alon2026,Teorema 1.1,Refutación de una conjetura.
+C4,D1,novedad,N1,alon2026,Resumen; §3 Alon; §4 Bloom; §5 Gowers,Matemáticos ajenos a la autoría del sistema; hubo contacto/invitación de OpenAI. Antecedentes de ideas reconocidos.
+C4,D2,estado,VIGENTE,alon2026,Búsqueda no exhaustiva; sin pasaje único,Sin refutación localizada.
+C4,D2,tipos de comprobación,V-EXT,alon2026,Resumen; §2; §6 Litt,Versión digerida y verificada por humanos; preprint; sin verificación formal reportada en la parte leída.
+C4,D3,autonomía,A,alon2026,Teorema 1.1 y texto previo; §5 Gowers; §6 Litt,Atribuida por coautores externos; no verificable de forma independiente.
+C4,D4,1 elegir problema,Sí,howlett2026,Párrafo sobre el planteamiento al modelo,Prensa: el equipo de OpenAI planteó la conjetura al modelo; el anuncio (lectura asistida) menciona una colección de problemas de Erdős sin dar su número.
+C4,D4,2 formular/formalizar,EI-NP,openai2026unitproof,Statement on AI Use,v3: el prompt fue redactado por una IA; no se dice si hubo reformulación humana.
+C4,D4,3 andamiaje/evaluador/prompt,EI-NP,openai2026unitproof,Statement on AI Use,"v3 (antes EI-NA): prompt publicado, sin pistas de método, y calificador de IA; no se dice quién diseñó ese flujo."
+C4,D4,4 pistas durante la búsqueda,No (declarado),alon2026,§5 Gowers,Gowers: sin intervención humana tras entrenar y plantear el problema. Declaración de un coautor.
+C4,D4,5 filtrar candidatos,EI-NP,openai2026unitproof,Statement on AI Use,v3 (antes EI-NA): la salida pasó por un calificador de IA; no se informa selección humana ni número de salidas.
+C4,D4,6 corregir/completar,No (declarado),alon2026,§4 Bloom,Bloom: la prueba original era válida y luego se mejoró.
+C4,D4,7 simplificar/generalizar/redactar,Sí,alon2026,§1; §2; §4,Prueba simplificada y generalizada por personas.
+C4,D4,8 validar,Sí,alon2026,§6 Litt; Resumen,"Revisión solicitada por personal de OpenAI; antes, calificador de IA y revisión interna (openai2026unitproof)."
+C4,D5,modelo y versión,parcial,alon2026,§1,"'Modelo interno', sin nombre."
+C4,D5,sistema accesible a terceros,ausente,alon2026,§1,Modelo interno.
+C4,D5,prompts/transcripciones,documentado,openai2026unitproof,Statement on AI Use (lectura asistida),v3 (antes parcial): el PDF reproduce el prompt y la respuesta final; el razonamiento enlazado es abreviado.
+C4,D5,código del método,EI-NA,-,-,No consultado.
+C4,D5,artefacto verificable,documentado,alon2026,§2,Demostración completa de la versión humana.
+C4,D5,cómputo,EI-NA,-,-,No consultado.
+C4,D5,fallos y denominador,EI-NA,openai2026unit,Anuncio (lectura asistida),El anuncio alude a un análisis de tasa de éxito cuyas cifras no se recuperaron.
+C4,D6,a publicación arbitrada,EI-NA,alon2026,-,Se leyó el preprint v1.
+C4,D6,b uso posterior por otro equipo,EI-NA,-,-,No se buscó.
+C4,D6,c valoración firmada de especialistas,documentado,alon2026,§3-6,"Contactados por el desarrollador; según Scientific American, no vieron la salida original, solo un razonamiento editado."
+C4,D6,d valoración de autores,documentado,openai2026unit,Anuncio del 20-may-2026,"El productor publica y valora su resultado. Es una fuente interesada, no corroboración independiente."
+C6,TIPO,tipo de logro,L4,sothanaphan2026,Resumen; §1,Resolución de un problema de Erdős; el redactor señala cercanía con métodos de Pomerance (2015).
+C6,D1,novedad,N1,tao2026mastodon; sothanaphan2026,"Mathstodon, hilo 7-ene-2026 y addendum 5-mar-2026; API pública","N1 provisional: consulta directa del hilo de Tao (7-ene-2026, addendum editado 5-mar-2026). Reconoce que el resultado explícito no estaba replicado, con métodos muy similares a Pomerance (2014). Una sola valoración especializada; novedad del resultado explícito, no del método. Sensibilidad N2 conserva solo C4."
+C6,D2,estado,VIGENTE,sothanaphan2026; erdosproblems728,Apéndice; página del problema,La página lo marca PROVED (LEAN) (lectura asistida).
+C6,D2,tipos de comprobación,V-FOR; V-EXT (parcial); V-AUT,sothanaphan2026; pomerance2026,"Sothanaphan, teorema 1 y §6; Pomerance, teorema 2, pp. 1, 5; 05_Lean/Resultados_compilacion_Lean.md","V-EXT parcial: Pomerance (2026), teorema 2, implica el resultado mediante una prueba distinta; métodos de 2014 y agradecimientos a Alexeev, Sothanaphan, Pollack y Tao. V-FOR: Erdos728b y Erdos728p compilados en Lean 4.24.0. Puente formal desde Pomerance (constante 0.5) acredita el enunciado formalizado del teorema 1; no certifica la prueba original de Aristotle ni corroboración externa de correspondencia."
+C6,D3,autonomía,A,sothanaphan2026,Resumen; apéndice,Según el redactor; el operador aclaró que no dio observación matemática y T. Tao respaldó la autonomía (relatado por el redactor).
+C6,D4,1 elegir problema,Sí,sothanaphan2026,Apéndice,El operador eligió el problema y ejecutó los sistemas.
+C6,D4,2 formular/formalizar,Sí,sothanaphan2026,Apéndice,El enunciado era ambiguo: participantes del foro fijaron la interpretación y se relanzó la consulta.
+C6,D4,3 andamiaje/evaluador/prompt,EI-NA,sothanaphan2026,-,Prompts de resolución no consultados.
+C6,D4,4 pistas durante la búsqueda,No (declarado),sothanaphan2026; tao2026mastodon,"Apéndice del escrito; Mathstodon, T. Tao, 7-ene-2026","Se mantiene No (declarado), con desacuerdo abierto. La comunidad precisó el enunciado; Tao (4/5) menciona indicaciones adicionales para C grande y reparaciones menores automáticas de Aristotle. No se acredita si las indicaciones contenían pistas matemáticas esenciales."
+C6,D4,5 filtrar candidatos,EI-NP,sothanaphan2026,-,No localizado en lo consultado.
+C6,D4,6 corregir/completar,EI-NP,sothanaphan2026,-,No localizado en lo consultado.
+C6,D4,7 simplificar/generalizar/redactar,Sí,sothanaphan2026,Agradecimientos; apéndice,"Redacción humana con ayuda sustancial de ChatGPT; otra ejecución de Aristotle, lanzada por una persona, simplificó la prueba."
+C6,D4,8 validar,Sí,sothanaphan2026,Apéndice,"Foro, formalización y revisión del redactor."
+C6,D5,modelo y versión,documentado,sothanaphan2026,Resumen,GPT-5.2 Pro y Aristotle (Harmonic).
+C6,D5,sistema accesible a terceros,EI-NA,-,-,Disponibilidad no comprobada.
+C6,D5,prompts/transcripciones,parcial,sothanaphan2026,Apéndice,Se enlaza la conversación de redacción; no se consultaron las de resolución.
+C6,D5,código del método,EI-NA,-,-,No consultado.
+C6,D5,artefacto verificable,documentado,sothanaphan2026; leanproofsrepo,"§6; Erdos728p.lean, commit 8822f7dd; 05_Lean/Resultados_compilacion_Lean.md","Erdos728b.lean (1422 líneas) formaliza la prueba de Aristotle, con erdos_728 y erdos_728_fc; Erdos728p.lean (6300 líneas) formaliza Pomerance, no #728 directamente. Ambos compilados en Lean 4.24.0, axiomas estándar; puente adicional compilado."
+C6,D5,cómputo,EI-NA,-,-,No localizado en lo leído.
+C6,D5,fallos y denominador,parcial,sothanaphan2026,Apéndice,Un primer resultado parcial y un segundo completo; sin número total de intentos.
+C6,D6,a publicación arbitrada,EI-NA,sothanaphan2026,-,Se leyó el preprint v5; no se localizó versión arbitrada.
+C6,D6,b uso posterior por otro equipo,documentado,sothanaphan2026,Apéndice 'beyond this proof',"Según el redactor, #729 y #401 admiten modificaciones del argumento; Pomerance escribió una extensión (no leída)."
+C6,D6,c valoración firmada de especialistas,documentado,tao2026mastodon; sothanaphan2026,"Mathstodon, hilo 7-ene-2026 y addendum 5-mar-2026; API pública",Hilo original de Tao leído mediante API pública. Reconoce novedad explícita con antecedentes metodológicos próximos; no equivale a verificación de la prueba.
+C6,D6,d valoración de autores,documentado,sothanaphan2026,Apéndice,El redactor lo presenta como hito.
+C5,TIPO,tipo de logro,LF,openai2026history,Entrada 7-oct-2026,Unidad principal: el resultado de Weil; dos manuscritos dependientes son consecuencias.
+C5,D1,novedad,NA,openai2026history,-,No se evalúa novedad de una afirmación retirada.
+C5,D2,estado,RETIRADO,openai2026history,Entrada 7-oct-2026,Retirar la prueba no implica que el enunciado sea falso.
+C5,D2,tipos de comprobación,EI-NA,openai2026history,-,No se sabe qué comprobación tuvo antes del retiro.
+C5,D3,autonomía,EI-NA,openai2026repo,How the results were produced,No consta qué procedimiento produjo este manuscrito.
+C5,D4,1 elegir problema,EI-NA,-,-,
+C5,D4,2 formular/formalizar,EI-NA,-,-,
+C5,D4,3 andamiaje/evaluador/prompt,EI-NA,-,-,
+C5,D4,4 pistas durante la búsqueda,EI-NA,-,-,
+C5,D4,5 filtrar candidatos,EI-NA,-,-,
+C5,D4,6 corregir/completar,EI-NA,-,-,
+C5,D4,7 simplificar/generalizar/redactar,EI-NA,-,-,
+C5,D4,8 validar,EI-NA,openai2026history,-,No consta quién detectó el error.
+C5,D5,modelo y versión,parcial,openai2026repo,README,Modelo interno sin nombre (descripción general del repositorio).
+C5,D5,sistema accesible a terceros,ausente,openai2026repo,README,Modelo no publicado.
+C5,D5,prompts/transcripciones,EI-NA,-,-,El README anuncia resúmenes de razonamiento solo de ciertas familias.
+C5,D5,código del método,EI-NA,-,-,
+C5,D5,artefacto verificable,parcial,openai2026history,Entrada 7-oct-2026,Avisos y versiones archivadas anunciados; no abiertos.
+C5,D5,cómputo,parcial,openai2026repo,README,"Promedio de campaña (3 h de cómputo tipo ChatGPT Pro por resultado), no específico."
+C5,D5,fallos y denominador,parcial,openai2026repo,README; history,Unos 4000 problemas planteados; no permite calcular una tasa de éxito.
+C5,D6,a publicación arbitrada,EI-NA,-,-,
+C5,D6,b uso posterior por otro equipo,EI-NA,openai2026history,"History, 7-oct-2026",Dos manuscritos dependientes retirados no acreditan uso por otro equipo. No se completó búsqueda independiente.
+C5,D6,c valoración firmada de especialistas,documentado,lekili2026,"§3 y resumen, v2","Lekili y Sheridan explican el error de signo; valoración crítica posterior, no reconocimiento de validez ni relevancia positiva."
+C5,D6,d valoración de autores,documentado,openai2026history,"History, 7-oct-2026",El productor explica el error y el retiro. Valoración correctiva del autor institucional; no se acredita validez.
+C7,TIPO,tipo de logro,L4,ju2026,§4.1–4.2; Apéndice 10 (Remark),"Construcción nueva según los autores («to the best of our knowledge»). Los mismos autores señalan que un ejemplo de Nagata (1962, Local rings, Ap. A1, E3.1), hallado por GPT-5.4 Pro, también responde negativamente al Problema 8a; ese ejemplo sería LR. Certeza media."
+C7,D1,novedad,N2,ju2026,Apéndice 10 (Remark); §4.2,"Escenario base N2 (unidad: la afirmación de los autores, es decir, la construcción concreta de Rethlas, que consideran nueva «to the best of our knowledge»); sin corroboración externa. Escenario alternativo N0 (unidad: la respuesta negativa al Problema 8a), porque los propios autores señalan que un anillo de Nagata (1962, Local rings, Ap. A1, E3.1) ya da un contraejemplo. La unidad de análisis del instrumento es la afirmación de la fuente; por eso N2 es la base y N0 se informa como sensibilidad, sin sustituirla. Certeza baja."
+C7,D2,estado,VIGENTE,ju2026,v2 (30-may-2026),Sin retiro ni refutación localizados al 29-nov-2026.
+C7,D2,tipos de comprobación,V-FOR; V-AUT,ju2026; andersonrepo2026,§4.4; Apéndice 16; §3.1; 05_Lean/Resultados_compilacion_Lean.md,"V-FOR: Anderson-Conjecture@b8bd37b7 compilado en Lean 4.29.0-rc8; main_theorem prueba copia literal de Challenge.lean, axiomas estándar. Comparator no ejecutado (solo Linux); definiciones originales no cotejadas externamente. V-AUT: agente verificador según autores. J. Jiang et al. comparten autores, no V-EXT."
+C7,D3,autonomía,A,ju2026,Resumen; §4.3–4.4,Asignación de los desarrolladores («essentially no human involvement»); contenido central generado por Rethlas (≈45 min) y formalizado por Archon.
+C7,D4,1 elegir problema,Sí,ju2026,§4.1,"Los autores encargaron a Rethlas explorar el Problema 8a de Anderson (Cahen et al., 2014)."
+C7,D4,2 formular/formalizar,Sí,ju2026; andersonrepo2026,Apéndice 16,Especificación formal breve (Challenge.lean) revisada por personas; autor de la especificación no identificado.
+C7,D4,3 andamiaje/evaluador/prompt,Sí,ju2026,§3; §4.4,"Personas diseñaron Rethlas y Archon, prepararon referencias iniciales con ayuda de agentes y descargaron PDF de pago."
+C7,D4,4 pistas durante la búsqueda,No (declarado),ju2026,§4.4; Ap. 14; Ap. 15.5,"Sin pistas declaradas en la búsqueda informal ni en el experimento principal de formalización («fully autonomous», §4.4). En un experimento de ablación separado (§4.4; Ap. 14), desde un punto con tres obligaciones abiertas, una rama recibió un esquema de prueba humano: resolvió las obligaciones en 2 h 12 min, frente a 3 h 43 min de la rama autónoma (40.8 % menos tiempo; la autónoma tardó 68.9 % más, «roughly 70% longer» según los autores). Archon no adoptó la estrategia completa sugerida (vía de dominios de Krull) y siguió con el criterio de Kaplansky, pero incorporó observaciones intermedias útiles. El Ap. 14 indica que el esquema no se usó en el experimento principal."
+C7,D4,5 filtrar candidatos,EI-NP,ju2026,-,No se informa filtrado humano de candidatos.
+C7,D4,6 corregir/completar,No (declarado),ju2026,§4.4; Ap. 15.1,Archon completó huecos de la prueba informal sin intervención declarada.
+C7,D4,7 simplificar/generalizar/redactar,Sí,ju2026,Apéndice 7,«Refactored by human authors solely to improve exposition and clarity»; Mathematical_Proof.pdf descrito como pulido manualmente en el repositorio.
+C7,D4,8 validar,Sí,ju2026; andersonrepo2026,Apéndice 16; §6,Personas revisaron la corrección semántica del enunciado formal; la prueba la valida Lean con Comparator.
+C7,D5,modelo y versión,parcial,ju2026,§3.1; Ap. 9; §4.4,GPT-5.4 (xhigh) vía OpenAI Codex para Rethlas; Archon con Claude Code sin modelo especificado para este caso.
+C7,D5,sistema accesible a terceros,parcial,ju2026; rethlasrepo2026; archonrepo2026,Repositorios (Apache-2.0),"Código abierto, pero requiere servicios comerciales; el agente informal completo de Archon no es abierto."
+C7,D5,prompts/transcripciones,parcial,ju2026,Apéndice 9,Salida en bruto de Rethlas publicada; no se publican todas las interacciones.
+C7,D5,código del método,documentado,rethlasrepo2026; archonrepo2026,Repositorios en GitHub,Apache-2.0 (síntesis automática de las páginas de GitHub).
+C7,D5,artefacto verificable,documentado,andersonrepo2026,README; config.json; 05_Lean/Resultados_compilacion_Lean.md,Proyecto Anderson-Conjecture@b8bd37b7 compilado (Lean 4.29.0-rc8); registros y axiomas en 05_Lean. Comparator no ejecutado.
+C7,D5,cómputo,documentado,ju2026,§4.3–4.4,≈45 min de Rethlas; ≈80 h de Archon; tres suscripciones de Claude Code Max.
+C7,D5,fallos y denominador,parcial,ju2026,§5.2.2; apéndices 15.3–15.4,Se describe una estrategia fallida con Zorn y una hipótesis de numerabilidad no justificada; se refactoriza. No se publica denominador total de intentos.
+C7,D6,a publicación arbitrada,EI-NA,neurips2026mathai,Página del taller MATH-AI,No se localizó una publicación arbitrada del estudio. La aceptación como póster en el taller MATH-AI de NeurIPS 2026 no demuestra que se arbitrara la prueba; mismo criterio que C4 y C6 (preprint sin versión arbitrada).
+C7,D6,b uso posterior por otro equipo,EI-NA,jiang2026rethlas,"Resumen; §2.1, Problema 2.3","No se localizó uso posterior por un equipo independiente. J. Jiang et al. (2026) comparten autores con Ju et al. (Jiang, Sun, Wang, Xiao), por lo que no cuenta como otro equipo; mismo criterio que C3."
+C7,D6,c valoración firmada de especialistas,EI-NP,ju2026,Agradecimientos,No se localizó valoración firmada de especialistas ajenos sobre el caso Anderson (B. Conrad verificó otro problema).
+C7,D6,d valoración de autores,documentado,ju2026,Resumen; §6,Los autores presentan el resultado como resolución automática de un problema abierto.

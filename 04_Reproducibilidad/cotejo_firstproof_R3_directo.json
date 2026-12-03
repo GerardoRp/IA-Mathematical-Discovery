@@ -1,0 +1,19 @@
+{
+ "celdas": 150,
+ "discrepancias": [],
+ "resueltos_fuente": {
+  "A": 7,
+  "B": 3,
+  "C": 9,
+  "D": 4,
+  "E": 0
+ },
+ "estricto_fuente": {
+  "A": 6,
+  "B": 1,
+  "C": 7,
+  "D": 2,
+  "E": 0
+ },
+ "discrepancias_derivadas": []
+}
